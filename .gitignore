@@ -1,0 +1,9 @@
+# SDLC runtime files: approval ticket, blocked-prompt flag, audit log
+.sdlc/
+.git/PR_BODY.md
+node_modules/
+coverage/
+*.log
+.env
+.env.*
+!.env.example

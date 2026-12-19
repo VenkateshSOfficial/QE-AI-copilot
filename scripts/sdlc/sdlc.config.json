@@ -1,0 +1,63 @@
+{
+  "artifactRoot": "docs/sdlc",
+  "templatesDir": ".github/skills/sdlc-workflow/templates",
+  "approvalValidMinutes": 30,
+  "stages": [
+    {
+      "id": "requirements",
+      "title": "Requirements",
+      "agent": "requirements-analyst",
+      "artifact": "requirements.md",
+      "requiredSections": ["Overview", "User Story", "Clarifications Log", "Functional Requirements", "Non-Functional Requirements", "Acceptance Criteria", "Out of Scope"]
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "agent": "solution-architect",
+      "artifact": "architecture.md",
+      "requiredSections": ["Overview", "Component Diagram", "Components & Responsibilities", "Data Flow", "Technology Choices", "Requirements Traceability"]
+    },
+    {
+      "id": "design-review",
+      "title": "Design Review",
+      "agent": "design-reviewer",
+      "artifact": "design-review.md",
+      "requiredSections": ["Review Scope", "Findings", "Agreed Design Decisions", "Architecture Changes Required"]
+    },
+    {
+      "id": "impl-plan",
+      "title": "Implementation Planning",
+      "agent": "implementation-planner",
+      "artifact": "impl-plan.md",
+      "requiredSections": ["Work Breakdown", "Dependency Graph", "Execution Order", "Blocked Tasks", "Definition of Done"]
+    },
+    {
+      "id": "implementation",
+      "title": "Implementation",
+      "agent": "developer",
+      "artifact": "implementation-log.md",
+      "requiredSections": ["Task Progress", "Files Changed", "Tests Added"]
+    },
+    {
+      "id": "code-review",
+      "title": "Code Review",
+      "agent": "code-reviewer",
+      "artifact": "code-review.md",
+      "requiredSections": ["Checklist Results", "Findings", "Verdict"]
+    },
+    {
+      "id": "verification",
+      "title": "Verification",
+      "agent": "qa-verifier",
+      "artifact": "verification-report.md",
+      "requiredSections": ["Unit Test Results", "Integration Test Results", "Output Document Quality Check", "Acceptance Criteria Verification", "Verdict"]
+    },
+    {
+      "id": "pull-request",
+      "title": "Pull Request",
+      "agent": "release-manager",
+      "artifact": "pr-description.md",
+      "requiredSections": ["Summary", "Changes Made", "Test Evidence", "Known Limitations", "Reviewer Checklist", "Changelog Entry"]
+    }
+  ]
+}
